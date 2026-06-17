@@ -1,0 +1,43 @@
+{
+  "build_command": "pnpm run build",
+  "capabilities": [
+    "server",
+    "db",
+    "user"
+  ],
+  "dev_command": "pnpm run dev",
+  "env_vars": {
+    "DATABASE_URL": "mysql://2sWT4GUkboXfZtK.root:tTjlWMQyG63yP2FEG260@gateway06.us-east-1.prod.aws.tidbcloud.com:4000/V6vaKemLid4fjXKXzaG66H?ssl={\"rejectUnauthorized\":true}"
+  },
+  "experiments": [
+    "no_db_push"
+  ],
+  "git_remote": {
+    "repo_url": "s3://vida-prod-gitrepo/webdev-git/310519663662180559/V6vaKemLid4fjXKXzaG66H",
+    "access_key_id": "ASIAZV3A2ECZLOZCRU5M",
+    "secret_access_key": "CeVmb3ePfKqGmQqT3jpNBdoB3lW5gHeoneaTrkj7",
+    "session_token": "IQoJb3JpZ2luX2VjELL//////////wEaCXVzLWVhc3QtMSJGMEQCIDLNn5RGVBdUwUg1yD/JJieI5XaS9ez75FaTme6c3FNdAiA8mQX+z5rP1xOlzW8bfDt2bgHoWtJkH1clnSygbo3GYyr2Awh7EAQaDDY2NTM4NjA5ODg2NiIMQmiHVmlPCB4YjXdfKtMD0CSXZvnVzINv3MlfUjyxTiTKoAP0zHXjzCwKcSq3NJJFl39wtIjLjLKdcfNh8rD4TMrEKxN1ZLfrRXeg0uFrBos3MDADTSUkRKXDoXrKrbFnk9nDHXrNvWKZl8jqRIWpqWFB1ClZd69nMUuJ8ikzShqU4ht1HaoZfSMBo40Udd/iQ3wS4qEwm80LvMfXsxno7f6iT4eDEFi3As2ak6bRIkZzD5AZcC8HENUlD/ogF4SgQZhQYuSvz6kBGyCm8Ic2nzU0/vmLMOWMR2s95Sjr7Cp/sjWbJkiHHBmbdP3BdgSQVPlWjBUhhSYWCIqIc0LhVUapQVlIIYB82swfsHwr3Z59Yv+J8OtJ7pC6uim3s+OaDNE1EB9Hv6ExbJJgyLuxjJrgX8Xd7f1hFpK1nqJChZ4MX1nRjbUaczwFEaZHg5mPYi3wNCJ9O597N+Qf7MQplRer0IRAyPnXfafqE23f8NVWyFJ1LU9qep3vwmZp+NZKUmQLTe0Y1cdLrdzhYsaHDsrgJo26T5N6O8DtqLBYVFW9Ob4B0qpFBGkDkTPan254c/ZMYk3lecyt6pCOX/aLDTDB+M8cKtIn+t5fwD0sXdN5qDBwpjQowr60jNJhMhw9vLowj7id0AY6ngHZpghzOHlyQ91T+I6Fe2B9x++e4nP5wcISl2VOx/QTwzvsW78oTotoVWVCrxjLMJJhOHu0Ly/pdCN9L+TYqIyLENmZc1PgVM8q9q7JZDL5oeGWqWvy5ULswfVj0Mxrrocja5zbFPi7MTyY/xkincg4WH5L2mKmv3/Ztdnm5k/d6gKYS3VZ8LC8l1p05OP+PrAQlkBwY6N9ZYqgRX2QJA==",
+    "expiration": "2026-05-16T05:46:55.000Z"
+  },
+  "name": "tradeos-mvp",
+  "path": "/home/ubuntu/tradeos-mvp",
+  "port": 3000,
+  "secrets": {
+    "BUILT_IN_FORGE_API_KEY": "Kxf3tckiJH7egmK78jabt9",
+    "BUILT_IN_FORGE_API_URL": "https://forge.manus.ai",
+    "JWT_SECRET": "AukGnnGrJrCZYKzf9TLNHC",
+    "OAUTH_SERVER_URL": "https://api.manus.im",
+    "OWNER_NAME": "yciqprdooy",
+    "OWNER_OPEN_ID": "QPT6jaWTkqH93gJPRroPnL",
+    "VITE_ANALYTICS_ENDPOINT": "https://manus-analytics.com",
+    "VITE_ANALYTICS_WEBSITE_ID": "4f6cb8d0-da7f-48b2-a3f9-0717570a0da1",
+    "VITE_APP_ID": "V6vaKemLid4fjXKXzaG66H",
+    "VITE_APP_LOGO": "",
+    "VITE_APP_TITLE": "TradeOS MVP",
+    "VITE_FRONTEND_FORGE_API_KEY": "G57vTBaVnxb33r8HvGQjRw",
+    "VITE_FRONTEND_FORGE_API_URL": "https://forge.manus.ai",
+    "VITE_OAUTH_PORTAL_URL": "https://manus.im"
+  },
+  "template_id": "web-db-user",
+  "test_command": "pnpm test"
+}
